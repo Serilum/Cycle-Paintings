@@ -1,6 +1,6 @@
 package com.serilum.cyclepaintings.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.cyclepaintings.util.Util;
 import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerLevel;

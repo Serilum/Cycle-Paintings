@@ -1,8 +1,8 @@
 package com.serilum.cyclepaintings;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.services.Services;
 import com.serilum.cyclepaintings.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.cyclepaintings.neoforge.events.NeoForgeBlockEvents;
 import com.serilum.cyclepaintings.neoforge.events.NeoForgePaintingEvent;

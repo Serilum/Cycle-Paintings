@@ -1,9 +1,9 @@
 package com.serilum.cyclepaintings;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.services.Services;
 import com.serilum.cyclepaintings.data.Constants;
 import com.serilum.cyclepaintings.events.BlockEvents;
 import com.serilum.cyclepaintings.events.PaintingEvent;
